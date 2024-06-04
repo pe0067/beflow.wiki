@@ -1,5 +1,3 @@
-# Instalacja
-
 Minimalna wersja programu Excel: 365 (wersja 2211).
 Wersja programu BIM Vision 2.28.0
 

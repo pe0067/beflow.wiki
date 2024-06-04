@@ -13,3 +13,7 @@ Aby rozpocząć pracę nad projektem w BeFlow, wykonujemy następujące kroki:
 ![image](https://github.com/pe0067/beflow/assets/86341947/a72f0e75-e089-4042-a753-8bd51133763c)
 * Na tym etapie możesz otworzyć arkusz i zacząć pracować. Kliknij "Open Excel DB"
 ![image](https://github.com/pe0067/beflow/assets/86341947/d06a59ff-6ec9-4ada-8d7a-ec4ee5d53a98)
+
+Pod przyciskiem Workbook config w zakładcze "Polbase" w Excelu - możemy powrócić do konfiguracji arkusza. 
+![image](https://github.com/pe0067/beflow/assets/86341947/f907001a-e0f7-465a-968a-0a11c1b6eb7b)
+

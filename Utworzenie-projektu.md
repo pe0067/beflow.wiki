@@ -8,3 +8,8 @@ Aby rozpocząć pracę nad projektem w BeFlow, wykonujemy następujące kroki:
 * Teraz powinno pojawić się okno wstępnej konfiguracji. Wpisujemy tu hasło którym zabezpieczymy plik przed przypadkową edycją. Ustawimy liczbę backupów oraz wybierzemy wg. potrzeb funkcje tworzenia backupu:
 	- Content backup: oznacza że tworzona będzie kopia całego zestawu zależności oraz modelu ifc.
 	- Daily backup: oznacza tworzenie kopii przy pierwszym uruchomieniu każdego dnia.
+![image](https://github.com/pe0067/beflow/assets/86341947/96325d91-20df-43f0-81a6-01dae8446bd9)
+* Teraz musisz poczekać do momentu zakończenia ładowania i zrzucania modelu. To okienko powinno zniknąć i wtedy przejdziesz dalej.
+![image](https://github.com/pe0067/beflow/assets/86341947/a72f0e75-e089-4042-a753-8bd51133763c)
+* Na tym etapie możesz otworzyć arkusz i zacząć pracować. Kliknij "Open Excel DB"
+![image](https://github.com/pe0067/beflow/assets/86341947/d06a59ff-6ec9-4ada-8d7a-ec4ee5d53a98)

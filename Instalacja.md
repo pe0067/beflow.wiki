@@ -13,8 +13,12 @@ Wersję oprogramowania Excel można sprawdzić naciskając Plik -> Konto -> Info
 
 <html>
 <body>
-<div styles="display:'flex'">
-<div styles="display:'inline-block'"><img src='https://github.com/pe0067/beflow/assets/86341947/d1fd402c-aef8-462a-be73-9df93ceeb0a2' /></div><div styles="display:'inline-block'">Wraz z wtyczką BE-FLOW zalecamy także instalacje wtyczki Object Info.</div>
+<div style=""
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+""">
+<div style="display:'inline-block'"><img src='https://github.com/pe0067/beflow/assets/86341947/d1fd402c-aef8-462a-be73-9df93ceeb0a2' /></div><div style="display:'inline-block'">Wraz z wtyczką BE-FLOW zalecamy także instalacje wtyczki Object Info.</div>
 </div>
 </body>
 </html>
